@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "272564402949",
+    "project_id": "warmsocial-bada6",
+    "storage_bucket": "warmsocial-bada6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272564402949:android:58c747028a031f5c41556c",
+        "android_client_info": {
+          "package_name": "com.example.social_media_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "272564402949-j2ihl72i0uven9da0arm0oot5ma4n589.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhR88u7PjJusZXILwC12XLRZMum_rBtTM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "272564402949-j2ihl72i0uven9da0arm0oot5ma4n589.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
